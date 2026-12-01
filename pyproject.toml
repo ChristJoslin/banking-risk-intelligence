@@ -1,0 +1,22 @@
+[project]
+name = "banking-risk-intelligence"
+version = "0.1.0"
+description = "End-to-end banking risk intelligence platform for data engineering, analytics, machine learning and AI."
+readme = "README.md"
+
+authors = [
+    { name = "MABIALA MBOUSSI CHRIST", email = "christ.mabiala.mboussi@gmail.com" }
+]
+
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+banking-risk-intelligence = "banking_risk_intelligence:main"
+
+[build-system]
+requires = ["uv_build>=0.12.21,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.uv.workspace]
+members = []
